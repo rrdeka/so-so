@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 8fdfe960e375fa0e1416bc4d5c8b55eefb065887 Raktim Deka <raktim.deka@leegality.com> 1786029357 +0530	commit (initial): So it's a Date ? ❤️ — initial release
+8fdfe960e375fa0e1416bc4d5c8b55eefb065887 0000000000000000000000000000000000000000 Raktim Deka <raktim.deka@leegality.com> 1786029357 +0530	Branch: renamed refs/heads/main to refs/heads/main
+8fdfe960e375fa0e1416bc4d5c8b55eefb065887 8fdfe960e375fa0e1416bc4d5c8b55eefb065887 Raktim Deka <raktim.deka@leegality.com> 1786029357 +0530	Branch: renamed refs/heads/main to refs/heads/main
+8fdfe960e375fa0e1416bc4d5c8b55eefb065887 2fd9f48873901e0433154c408cd79d547db281b7 Raktim Deka <raktim.deka@leegality.com> 1786033660 +0530	commit: Inline email credentials (Netlify env vars unavailable on this plan)
+2fd9f48873901e0433154c408cd79d547db281b7 3e426c81e491930767818b0eec4aacbff7b8ec45 Raktim Deka <raktim.deka@leegality.com> 1786035077 +0530	commit: Add Vercel support: /api/send-email function, vercel.json SPA rewrites

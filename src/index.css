@@ -1,0 +1,143 @@
+@import 'tailwindcss';
+@import 'react-datepicker/dist/react-datepicker.css';
+
+@theme {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+
+  --color-night: #0b0716;
+  --color-blush: #f472b6;
+  --color-orchid: #a855f7;
+  --color-iris: #6d28d9;
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-pulse-slow: pulse 4s ease-in-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-14px);
+    }
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-night);
+  color: #fff;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- reusable glass card ---------- */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 8px 40px rgba(109, 40, 217, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glow-text {
+  text-shadow:
+    0 0 24px rgba(244, 114, 182, 0.55),
+    0 0 60px rgba(168, 85, 247, 0.35);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ec4899, #a855f7);
+  box-shadow:
+    0 4px 24px rgba(236, 72, 153, 0.45),
+    0 0 60px rgba(168, 85, 247, 0.25);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow:
+    0 8px 32px rgba(236, 72, 153, 0.6),
+    0 0 80px rgba(168, 85, 247, 0.4);
+}
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+/* ---------- react-datepicker dark/glass restyle ---------- */
+.react-datepicker {
+  background: #170f2b !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 1rem !important;
+  font-family: var(--font-body) !important;
+  color: #fff !important;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+.react-datepicker__header {
+  background: rgba(168, 85, 247, 0.15) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+.react-datepicker__current-month,
+.react-datepicker__day-name,
+.react-datepicker-time__header {
+  color: #fff !important;
+}
+.react-datepicker__day,
+.react-datepicker__time-name {
+  color: rgba(255, 255, 255, 0.85) !important;
+  border-radius: 9999px !important;
+}
+.react-datepicker__day:hover {
+  background: rgba(236, 72, 153, 0.35) !important;
+}
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background: linear-gradient(135deg, #ec4899, #a855f7) !important;
+  color: #fff !important;
+}
+.react-datepicker__day--disabled {
+  color: rgba(255, 255, 255, 0.25) !important;
+}
+.react-datepicker__time-container,
+.react-datepicker__time,
+.react-datepicker__time-box {
+  background: #170f2b !important;
+  color: #fff !important;
+}
+.react-datepicker__time-list-item {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+.react-datepicker__time-list-item:hover {
+  background: rgba(236, 72, 153, 0.35) !important;
+}
+.react-datepicker__time-list-item--selected {
+  background: linear-gradient(135deg, #ec4899, #a855f7) !important;
+}
+.react-datepicker__triangle {
+  display: none !important;
+}
+.react-datepicker-popper {
+  z-index: 50 !important;
+}
+
+/* ---------- accessibility: calm everything down if requested ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

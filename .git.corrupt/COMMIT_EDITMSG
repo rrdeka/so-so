@@ -1,0 +1,6 @@
+Add Vercel support: /api/send-email function, vercel.json SPA rewrites
+
+Frontend now calls /api/send-email on both platforms (Netlify maps it
+to its function via redirect). Netlify config kept for compatibility.
+
+Co-Authored-By: Claude Fable 5 <noreply@anthropic.com>
